@@ -406,6 +406,15 @@ function showNotFound() {
   }
 
   const art = typeof getArticleAC === 'function' ? getArticleAC(id) : ARTICLES_AC.find(a => a.id === id);
+  if (!art && !window.__artFresco) {
+    /* No está en la copia de articles-ac.js que el navegador (o Googlebot, que guarda los JS semanas) tenía en caché:
+       pedir la vigente UNA vez antes de rendirse (si no, el artículo nuevo sale «no encontrado» + noindex).
+       articles-ac.js declara ARTICLES_AC con var → se reemplaza. Gemelo de PRODIGY. */
+    window.__artFresco = 1;
+    var sf = document.createElement('script'); sf.src = '/articles-ac.js?t=' + Date.now();
+    sf.onload = sf.onerror = function () { init(); };
+    document.head.appendChild(sf); return;
+  }
   if (!art) {
     /* Enlace viejo a un artículo repetido que se retiró: ir a la versión vigente del mismo tema.
        El id automático es «<tema>-AAAA-MM-DD-xxxx» (el archivo va del más nuevo al más viejo). */

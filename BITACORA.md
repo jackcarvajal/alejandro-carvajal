@@ -5,6 +5,11 @@ Comparte BD Supabase (`zgihrwqfyvgyapbwzkvw`) con PRODIGY, separados por columna
 
 ---
 
+## 2026-12-01 (a) — Search Console: artículos nuevos con noindex (paridad con PRODIGY)
+
+- ✅ article.html: si el artículo no está en la copia en caché de articles-ac.js (Googlebot guarda los JS semanas), pide /articles-ac.js?t=… una vez antes de poner noindex. ARTICLES_AC pasa a var (gen-articulo-ac.js igual).
+- ✅ Home: quitado el SearchAction (seguimiento-caso?id={search_term_string}; Google retiró ese cuadro en 2024). _redirects revisado: 61 reglas, dentro del límite. SW alejandro-v30.
+
 ## 2026-11-27 (a) — Planes de modelos en el portal
 
 - 🟡 Portal del cliente: sección «Planes de modelos» (Modelos 50 / 100 / 200) con su propio saldo («modelos disponibles») y los lotes pendientes dicen «modelos» o «créditos». Admin: se pueden cargar planes de modelos. Depende del SQL sql/creditos-planes-modelos-2026.sql (repo PRODIGY, pendiente de correr); mientras tanto el portal se ve igual que antes. creditos.js ?v=20261127a · SW alejandro-v29.

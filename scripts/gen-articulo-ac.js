@@ -359,7 +359,7 @@ function readExistingArticles() {
   return m.exports.ARTICLES_AC;
 }
 function serializeArticles(articles) {
-  const header = `/* ============================================================\n   Alejandro Carvajal CAD/CAM — Base de articulos tecnicos\n   Ultima actualizacion automatica: ${todayISO()}\n   ============================================================ */\n\nconst ARTICLES_AC = [\n\n`;
+  const header = `/* ============================================================\n   Alejandro Carvajal CAD/CAM — Base de articulos tecnicos\n   Ultima actualizacion automatica: ${todayISO()}\n   ============================================================ */\n\nvar ARTICLES_AC = [\n\n`;
   const footer = '\n];\n\nif (typeof module !== "undefined") module.exports = { ARTICLES_AC };\n';
   const items = articles.map(a => '/* ─────────────────────────────────────────────────── */\n' + JSON.stringify(a, null, 2)).join(',\n\n');
   return header + items + footer;
