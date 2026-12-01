@@ -5,6 +5,10 @@ Comparte BD Supabase (`zgihrwqfyvgyapbwzkvw`) con PRODIGY, separados por columna
 
 ---
 
+## 2026-12-01 (b) — Guías: capturas sin recorte (paridad con PRODIGY)
+
+- ✅ /guias-quirurgicas: las 3 capturas del plan digital pasan de object-fit:cover (recortaba 13–18 %) a contain con fondo oscuro. SW alejandro-v31.
+
 ## 2026-12-01 (a) — Search Console: artículos nuevos con noindex (paridad con PRODIGY)
 
 - ✅ article.html: si el artículo no está en la copia en caché de articles-ac.js (Googlebot guarda los JS semanas), pide /articles-ac.js?t=… una vez antes de poner noindex. ARTICLES_AC pasa a var (gen-articulo-ac.js igual).
