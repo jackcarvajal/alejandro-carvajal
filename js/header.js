@@ -885,7 +885,7 @@ if (location.pathname.indexOf('/app/') !== 0) { (function () { var s = document.
       '• Unidad cementada (corona, carilla, incrustación, póntico): $12 USD | Express (desde 15 min en trabajos simples): +$10 USD\n' +
       '• Corona atornillada: $18 USD · corona sobre pilar personalizado: $30 USD (corona + pilar)\n' +
       '• Guía quirúrgica (1 implante): desde $60 USD\n' +
-      '• Férula oclusal: $25 USD\n' +
+      '• Férula oclusal: $36 USD · dentadura completa: $48 USD por arcada · parcial flexible: $48 USD\n' +
       '• Full Arch / híbrida: $12 USD por unidad (+ barra $150 USD por arcada si lleva barra)\n\n' +
       'TIEMPOS (desde que el caso está completo y pagado): normal 24 a 48 h hábiles, según el caso y los trabajos en cola; express con costo adicional: desde 15 minutos en trabajos simples (una corona o un modelo) y desde 2 h en los demás, sujeto a la carga de trabajo y al volumen interno (di siempre «desde» con esa condición; nunca prometas «máximo 24 h») · casos complejos (Full Arch, guías quirúrgicas, diseño de sonrisa, planificación) plazo acordado por caso.\n' +
       'HORARIO: lunes a viernes de 8 a.m. a 5 p.m. (hora Colombia). Recepción de casos 24/7; lo recibido completo antes de las 12:00 cuenta desde ese día, después desde el siguiente día hábil. Caso completo: arcada preparada, antagonista, registro de mordida y orden con número de diente, tipo de restauración y material.\n' +
