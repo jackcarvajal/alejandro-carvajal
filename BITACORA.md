@@ -5,6 +5,9 @@ Comparte BD Supabase (`zgihrwqfyvgyapbwzkvw`) con PRODIGY, separados por columna
 
 ---
 
+## 2026-12-03 (d) — Alineadores: 1 revisión incluida y precio por caso
+- ✅ /alineadores: «1 revisión incluida» (antes 2) en la página y el JSON-LD; «el precio es por caso (las dos arcadas)», ya no «por arco» (regla del 24-nov: US$90 / $250.000 el caso). SW alejandro-v36.
+
 ## 2026-12-03 (c) — Diseño de implantes más alto y parcial según dientes
 - ✅ Alejandro: «estos costos están un poco bajos» (diseño de implantes) y «la parcial depende de unidades». Pesos: full arch/híbrida $35.000 por diente · encía $15.000 por diente (US$5) · barra $300.000 · corona atornillada $70.000 · pilar personalizado $70.000 (ajuste de Alejandro el mismo día) · parcial flexible o acrílica de 1 a 4 dientes $150.000 (US$40) · parcial de 5 dientes o más $300.000 (como dentadura, US$80) · esqueleto $150.000 (US$60). Los dólares de implantes no cambian.
 - ✅ Respaldo de calculadora y flujo de diseño actualizado. SW alejandro-v35.
