@@ -6,8 +6,8 @@ Comparte BD Supabase (`zgihrwqfyvgyapbwzkvw`) con PRODIGY, separados por columna
 ---
 
 ## 2026-12-03 (a) — Férulas y removibles a precio de mercado (igual en PRODIGY)
-- ✅ Decisión de Alejandro: férulas de descarga, reposicionamiento, plano de mordida, guía de desgaste y protector deportivo $90.000 / US$36 · NTI $60.000 / US$24 · blanqueamiento $25.000 / US$10 por arcada · retenedor $38.000 / US$15 · dentadura completa, parcial flexible y esqueleto $120.000 / US$48 · monobloque $60.000 / US$24 · base de sobredentadura $130.000 / US$52 (dólares = pesos ÷ 2.500, más caro afuera).
-- ✅ calculadora-diseno (PRECIOS_USD, etiquetas y respaldo CAT; retenedor, desgaste, plano, parcial y NTI ahora salen del catálogo) · flujo-diseno (férula US$36) · asistente (js/header.js ?v=20261203a en 83 páginas). SW alejandro-v32.
+- ✅ Decisión de Alejandro: férulas de descarga, reposicionamiento, plano de mordida, guía de desgaste y protector deportivo $90.000 / US$36 · NTI $60.000 / US$24 · blanqueamiento $25.000 / US$10 por arcada · retenedor $38.000 / US$15 · parcial flexible y esqueleto $120.000 / US$48 · dentadura completa $200.000 / US$80 y monobloque $100.000 / US$40 por arcada (Ingelab cobra US$75 ≈ $300.000 por arcada, solo diseño) · base de sobredentadura $130.000 / US$52 (dólares = pesos ÷ 2.500, más caro afuera).
+- ✅ calculadora-diseno (PRECIOS_USD, etiquetas y respaldo CAT; retenedor, desgaste, plano, parcial y NTI ahora salen del catálogo) · flujo-diseno (férula US$36) · asistente (js/header.js ?v=20261203b en 83 páginas). SW alejandro-v33.
 - 🟡 Catálogo: sql/catalogo-removibles-ferulas-2026.sql en el repo PRODIGY — hasta que Alejandro lo corra, la web sigue leyendo los precios viejos de la base.
 
 ## 2026-12-01 (b) — Guías: capturas sin recorte (paridad con PRODIGY)
